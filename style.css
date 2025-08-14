@@ -4,11 +4,15 @@
 * {
 	padding:0;
 	margin:0;
+	box-sizing: border-box;
 }
 body {
 	font-family: "Poppins","Battambang", sans-serif;
 	font-size: 14px;
 	background-color: #1b2232;
+}
+.font-kh{
+	font-size: 2.5rem;
 }
 .section-content h4{
 	color:#1b2232;
@@ -138,8 +142,18 @@ h6 {
 .svg-wave {
 	position: absolute;
 	bottom: 0;
+	left: 0;
 	width: 100%;
-}
+	height: auto; /* Optional, ensures proportional scaling */
+	overflow: hidden; /* Prevents content overflow */
+  }
+  
+  .svg-wave .svg-hero {
+	display: block;
+	width: 100%; /* Ensures the image fills the parent */
+	height: auto; /* Maintains aspect ratio */
+  }
+  
 .banner-text {
 	padding-right:80px;
 	margin:50px 0px 0px;

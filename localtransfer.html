@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>App Demo Download AC</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
+  <link rel="stylesheet" href="/css/animate.css">
+  <link rel="stylesheet" href="/style.css">
+  <!-- link cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css"
+    integrity="sha384-WskhaSGFgHYWDcbwN70/dfYBj47jz9qbsMId/iRN3ewGhXQFZCSftd1LZCfmhktB" crossorigin="anonymous">
+  <link rel="stylesheet" type="text/css" href="style.css" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.1.0/css/all.css"
+    integrity="sha384-lKuwvrZot6UHsBSfcMvOkWwlCMgc0TaWr+30HWe3a4ltaBwTZhyTEggF5tJv8tbt" crossorigin="anonymous">
+  
+    
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<style>
+  /* Set dropdown background to blue and text color to white */
+  .dropdown-menu {
+    background-color: rgb(9, 9, 45);/* Semi-transparent white background */
+      backdrop-filter: blur(500px); /* Apply blur effect */
+      border: none; /* Optional: remove the border */
+      border-radius: 8px; /* Optional: add rounded corners */
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Optional: add a shadow */
+    }
+
+    /* Optional: Enhance the font and appearance of dropdown items */
+    .dropdown-item {
+      font-size: 18px;
+      font-weight: bold;
+      color: #333; /* Dark text color */
+    }
+
+    /* Optional: Hover effect */
+    .dropdown-item:hover {
+      background-color: rgba(0, 123, 255, 0.2); /* Highlight on hover */
+      color: #007bff; /* Text color on hover */
+    }
+  .dropdown-menu {
+      margin-top: 0 !important; /* Remove top margin */
+      padding-top: 0 !important;
+      padding-bottom: 0 !important;
+    }
+    .dropdown-item {
+      font-size: 14px; /* Adjust font size */
+      line-height: 1.5; /* Adjust line height */
+    }
+    .nav-link {
+      margin: 0 !important; /* Remove top/bottom margins */
+    }
+    
+
+
+    /* Dropdown styles */
+    .subnav-content {
+      display: none; /* Hidden by default */
+      position: absolute;
+      background-color: #f9f9f9; /* Light background */
+      min-width: 200px;
+      z-index: 1;
+      border-radius: 5px;
+     transform: translate(0 , 40px);
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Shadow effect */
+    }
+
+    .subnav-content a {
+      color: black; /* Black text */
+      padding: 10px 16px;
+      text-decoration: none;
+      display: block;
+      transition: background-color 0.3s ease;
+    }
+
+    .subnav-content a:hover {
+      background-color: #ddd; /* Gray background on hover */
+    }
+
+    /* Show dropdown on hover */
+    .navbar a:hover + .subnav-content,
+    .subnav-content:hover {
+      display: block;
+    }
+
+    /* Adjust position for dropdown */
+    .subnav-content {
+      margin-top: 5px;
+    }
+</style>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container"> <a class="navbar-brand navbar-logo">Download App </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"> <span
+          class="fas fa-bars"></span> </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"> <a class="nav-link" href="/Applight/index.html">ទំព័រដើម</a> </li>
+          
+          <!-- <li class="nav-item"> -->
+            <a href="">ទូទៅ<i  style="gap: 10px;" class="fa fa-caret-down"></i></a>
+            <div class="subnav-content">
+              <a href="/Applight/view account .html">ឆែកមើលគណនី</a>
+              <a href="/Applight/request bank.html">ស្នើសុំបើកគណនីធនាគារ</a>
+              <a href="/Applight/localtransfer.html">ការផ្ទេរប្រាក់ក្នុងស្រុក</a>
+              <a href="/Applight/changepin.html">របៀបផ្លាស់ប្តូរលេខសម្ងាត់ថ្មី</a>
+            </div>
+          <!-- </li> -->
+
+          <li class="nav-item"> <a class="nav-link" href="/index.html" >ប្រព័ន្ធសុវត្ថភាព</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="2">ការដំឡើងកម្មវិធី</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="3">ការចុះឈ្មោះ</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="4">ឈ្មោះក្រុម</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="5">ការប្រឹក្សាសំណួរ</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="6">ការសួរសំណួរបន្ទាន់</a> </li>
+          <li class="nav-item"> <a class="nav-link" href="#" data-scroll-nav="7">ទាញយក</a> </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-------Video End------->
+
+  <!-------Features Start------->
+  <section class="feature section-padding " data-scroll-index='2'>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="sectioner-header text-center" style="margin-top: 50px;">
+            <h3 style="color: #fff;  ">How to transfer money to phone number</h3>
+            <span class="line"></span>
+            <p>អ្នកអាចប្រើទូរស័ព្ទអេស៊ីលីដា ទាំងប្រាក់រៀល និងដុល្លារអាមេរិក ជាមួយនឹងគណនីកាបូបតែមួយ ហើយផ្ទេរប្រាក់ទៅកាន់លេខទូរស័ព្ទណាមួយក្នុងប្រទេសកម្ពុជា ដោយមិនចាំបាច់ស្គាល់លេខគណនីរបស់អ្នកទទួល។</p>
+          </div>
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>១. សូមលោកអ្នក ធ្វើការចុចបើកទៅលើកម្មវិធី Acleda Bank ៖</h5>
+                    <p>បន្ទាប់ពីលោកអ្នកបានធ្វើការចុចបើក ជ្រើសរើសម៉ឺនុយ "ផ្ទេរ"</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/requestAcount/1.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>២.​ បន្ទាប់មកសូមលោកអ្នកធ្វើការចុចបញ្ចូល នូវ  ៖</h5>
+                    <p>Touch ID, Facial ឬបញ្ចូលកូដ PIN ដើម្បីចូលទៅមើលគណនី</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/viewsAcount/2.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>៣.​ បន្ទាប់មកសូមលោកអ្នកធ្វើការ ៖</h5>
+                    <p>ជ្រើសរើស "គណនីអេស៊ីលីដា | លេខទូរស័ព្ទ"</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/transfer/3.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>៤.​ បញ្ចូលព័ត៌មានផ្ទេរប្រាក់ (ជ្រើសរើសគណនីឥណពន្ធ បញ្ចូលលេខទូរស័ព្ទរបស់អ្នកទទួល និងចំនួនផ្ទេរប្រាក់) ៖</h5>
+                    <p>ចុចប៊ូតុង "យល់ព្រម"</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/transfer/4.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>៥.​ បន្ទាប់មកសូមលោកអ្នកធ្វើការផ្ទៀងផ្ទាត់ព័ត៌មានរបស់អ្នក ៖</h5>
+                    <p>ចុចប៊ូតុង "បញ្ជាក់"</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/transfer/5.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-content text-center">
+            <div class="row">
+              <div class="col-md-4 col-sm-12">
+                <div class="media single-feature wow fadeInUp" data-wow-delay="0.2s">
+                  <div class="media-body text-right media-right-margin">
+                    <h5>៦.​ ការផ្ទេរប្រាក់របស់អ្នកត្រូវបានបញ្ចប់ ៖</h5>
+                    <p>ក្នុងករណីលេខទូរស័ព្ទរបស់អ្នកទទួលមិនត្រូវបានចុះឈ្មោះនៅឡើយ អ្នកនឹងទទួលបានលេខកូដមាសដែលត្រូវផ្តល់ឱ្យអ្នកទទួលដើម្បីដកប្រាក់។</p>
+                  </div>
+                  <div class="media-right icon-border"> <span class="fa-brands fa-app-store" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4 d-none d-md-block d-lg-block">
+                <div class="feature-mobile"> <img src="/Applight/picture/transfer/6.png" class="img-fluid wow fadeInUp" /> </div>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-------Team End------->
+
+  <!-------Testimonial Start------->
+  <section class="testimonial section-padding"  data-scroll-index='4'>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="sectioner-header text-center white">
+            <h3>សមាជិកក្រុមទី ៦</h3>
+            <span class="line"></span>
+            <p class="white">សមាសភាពសមាជិកក្រុមទី ៦ ដែលបានចូលរួមក្នុងការបង្កើតការងារបានយ៉ាងល្អ</p>
+          </div>
+
+          <div class="section-content">
+            <div class="row">
+              <div class="offset-md-2 col-md-8 col-sm-12">
+                <div class="slider">
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/3.png" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Phin Chansophal</span>តួនាទី ៖ ជាអ្នកដឹកនាំក្រុម</span> 
+                       ជាអ្នកសរសេរ​កូដ និងជាអ្នកមើលការខុសត្រូវសម្របសម្រួលរាល់បញ្ហាដែលកើតមានឡើងកំឡុងពេលចាប់ផ្ដើមធ្វើ ការងារមួយនេះ ។
+                    </div>
+                  </div>
+
+        
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/2.png" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Kheang Sokheng</span>តួនាទី ៖ ជាអ្នកសម្របសម្រួលកូដ</span> 
+                        ជាអ្នកកែសម្រួលកូដ និង Update រាលល់ទិន្នន័យដែលចង់ផ្លាស់ប្ដូរ និងជាអ្នក Deploy វេបសាយ ។
+                    </div>
+                  </div>
+                  
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/1.png" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Khen Vireak</span>តួនាទី ៖ ស្វែករកទិន្នន័យដែលពាក់ព័ន្ធ</span> 
+                      បានជួយសម្រួលក្នុងការស្វែងរក រូបភាព​ ផ្ដល់គំនិតក្នុងការ Design Website និងទិន្នន័យមួយចំនួន ។
+                    </div>
+                  </div>
+
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/4.png" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Pes Sokry</span>តួនាទី ៖ ស្វែករកទិន្នន័យដែលពាក់ព័ន្ធ</span> 
+                      បានជួយសម្រួលក្នុងការស្វែងរក រូបភាព​ ផ្ដល់គំនិតក្នុងការ Design Website និងទិន្នន័យមួយចំនួន ។
+                    </div>
+                  </div>
+
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/5.png" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Pes Sokry</span>តួនាទី ៖ ជួយសម្រួលក្នុងការធ្វើ Slide </span> 
+                       ជួយសម្រួលក្នុងការធ្វើស្លាយសម្រាប់ឡើងធ្វើបទបង្ហាញ ដែលបាក់ព័ន្ធជាមួយនិង Project ការងារក្រុម។
+                    </div>
+                  </div>
+                  
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/6.jpg" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>រិន បញ្ញា</span>តួនាទី ៖ ស្វែករកទិន្នន័យដែលពាក់ព័ន្ធ</span> 
+                      ជួយសម្រួលក្នុងការធ្វើស្លាយសម្រាប់ឡើងធ្វើបទបង្ហាញ ដែលបាក់ព័ន្ធជាមួយនិង Project ការងារក្រុម។
+                    </div>
+                  </div>
+                  
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/7.jpg" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>Rern Ravath</span>តួនាទី ៖ ស្វែករកទិន្នន័យដែលពាក់ព័ន្ធ</span> 
+                      ជួយសម្រួលក្នុងការធ្វើស្លាយសម្រាប់ឡើងធ្វើបទបង្ហាញ ដែលបាក់ព័ន្ធជាមួយនិង Project ការងារក្រុម។
+                    </div>
+                  </div>
+
+                  <div class="slider-item">
+                    <div class="test-img"><img src="member/8.jpg" alt="Placeholder" width="157" height="157"></div>
+                    <div class="test-text"><span class="title"><span>ធីម រិទ្ធថារ៉ូ</span>តួនាទី ៖ ស្វែករកទិន្នន័យដែលពាក់ព័ន្ធ</span> 
+                      ជួយសម្រួលក្នុងការធ្វើស្លាយសម្រាប់ឡើងធ្វើបទបង្ហាញ ដែលបាក់ព័ន្ធជាមួយនិង Project ការងារក្រុម។
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-------Testimonial End------->
+
+  <!-------FAQ Start------->
+  <section class="faq section-padding prelative" data-scroll-index='5'>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="sectioner-header text-center">
+            <h3>ប្រឹក្សាយោបល់</h3>
+            <span class="line"></span>
+            <p style="color: red;">នេះគឺជាសំណួរឧទាហរណ៍មួយចំនួនដែលអ្នកអាចប្រើដើម្បីប្រមូលព័ត៌មានអំពីការទាញយកកម្មវិធីមួយ។ ទាំងនេះអាចត្រូវបានកែសម្រួលសម្រាប់ការស្ទង់មតិអ្នកប្រើប្រាស់ មតិកែលម្អ ឬការពិភាក្សាទូទៅ៖.</p>
+          </div>
+          <div class="section-content">
+            <div class="row">
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.2s">
+                <h4>តើអ្នកកំពុងប្រើឧបករណ៍អ្វីដើម្បីទាញយកកម្មវិធី (ឧ. Android, iOS, Windows)?</h4>
+              </div>
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.2s">
+                <h4>តើអ្នកនឹងវាយតម្លៃដំណើរការទាញយកកម្មវិធី (ងាយស្រួល មធ្យម ពិបាក) យ៉ាងដូចម្តេច?</h4>
+              </div>
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.4s">
+                <h4>តើអ្នកអាចស្វែងរកកម្មវិធីបានយ៉ាងងាយស្រួលនៅក្នុងហាងកម្មវិធី ឬគេហទំព័រមែនទេ?</h4>
+              </div>
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.4s">
+                <h4>តើកម្មវិធីបានទាញយកដោយគ្មានបញ្ហាទេ?</h4>
+              </div>
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.6s">
+                <h4>តើលក្ខណៈពិសេសអ្វីខ្លះដែលអ្នកសម្រេចចិត្តទាញយកកម្មវិធីនេះ?</h4>
+              </div>
+              <div class="col-md-6 faq-content wow fadeInUp" data-wow-delay="0.6s">
+                <h4>តើ​អ្នក​បាន​ជួប​បញ្ហា​អ្វី​ខ្លះ​ពេល​កំពុង​ទាញ​យក​កម្មវិធី? បើដូច្នេះសូមពណ៌នា។</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-------FAQ End------->
+
+  <!-------Contact Start------->
+  <section class="contact section-padding" data-scroll-index='6'>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+          <div class="sectioner-header text-center">
+            <h3 style="color: #fff;">Contact us</h3>
+            <span class="line"></span>
+            <p>សូមធ្វើការបញ្ចូលព័ត៌មានណាមួយប្រសិនបើអ្នក មិនច្បាស់និងកំពុងតែជួបបញ្ហាណាមួយដែលមិនអាចដោះស្រាយខ្លួនឯង សូមធ្វើតមដូចខាងក្រោម​ ៖ </p>
+          </div>
+          <div class="section-content">
+            <div class="row">
+              <div class="col-sm-12 col-md-12 col-lg-8">
+                <form id="contact_form" action="">
+                  <div class="row">
+                    <div class="col">
+                      <input type="text" id="your_name" class="form-input w-100" name="full-name"
+                        placeholder="Full Name" required>
+                    </div>
+                    <div class="col">
+                      <input type="email" id="email" class="form-input w-100" name="email" placeholder="Email" required>
+                    </div>
+                  </div>
+                  <input type="text" id="subject" class="form-input w-100" name="subject" placeholder="Subject">
+                  <textarea class="form-input w-100" id="message" placeholder="Message" name="message"></textarea>
+                  <button class="btn-grad w-100 text-uppercase" type="submit" name="button">submit</button>
+                </form>
+              </div>
+              <div class="col-sm-12 col-md-12 col-lg-4">
+                <div class="contact-info white">
+                  <div class="contact-item media"> <i class="fa fa-map-marker-alt media-left media-right-margin"></i>
+                    <div class="media-body">
+                      <p class="text-uppercase">Address</p>
+                      <p class="text-uppercase">Royal University of Phnom Penh</p>
+                    </div>
+                  </div>
+                  <div class="contact-item media"> <i class="fa fa-mobile media-left media-right-margin"></i>
+                    <div class="media-body">
+                      <p class="text-uppercase">Phone</p>
+                      <p class="text-uppercase"><a class="text-white" href="tel:+15173977100">0885188907</a> </p>
+                    </div>
+                  </div>
+                  <div class="contact-item media"> <i class="fa fa-envelope media-left media-right-margin"></i>
+                    <div class="media-body">
+                      <p class="text-uppercase">E-mail</p>
+                      <p class="text-uppercase"><a class="text-white"
+                          href="mailto:abcdefg@gmail.com">sophalphin@32gmail.com</a> </p>
+                    </div>
+                  </div>
+                  <div class="contact-item media"> <i class="fa fa-clock media-left media-right-margin"></i>
+                    <div class="media-body">
+                      <p class="text-uppercase">Working Hours</p>
+                      <p class="text-uppercase">Every Time For Your.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-------Contact End------->
+
+  <!-------Download End------->
+  <footer class="footer">
+    <div class="footer-navigation">
+      <ul>
+        <li><a href="#">Site Map</a></li>
+        <li><a href="#">Form Center</a></li>
+        <li><a href="#">User Manual</a></li>
+        <li><a href="#">Security Tips</a></li>
+        <li><a href="#">Newsletter</a></li>
+        <li><a href="#">Legal and Privacy Notice</a></li>
+      </ul>
+    </div>
+  
+    <div class="footer-info">
+      <p>Original by: Mr.Sophal</p>
+      <p>&  Mr.Sokheang</p>
+    </div>
+    <h2 class="title"">CONNECT WITH US ON</h2>
+    <div class="gridt-footer">
+        <img src="/picture/PCIDSS (1).jpg" alt="">
+        <img src="/picture/IRQS.jpg" alt="">
+    </div>
+    <h2 class="title">CONNECT WITH US ON</h2>
+    <div class="footer-social">
+      <a href="#"><img src="/picture/icon-coolapp.jpg" alt="Facebook"></a>
+      <a href="#"><img src="/picture/icon-snapkyu.jpg" alt="Twitter"></a>
+      <a href="#"><img src="/picture/icon-facebook.png" alt="Instagram"></a>
+      <a href="#"><img src="/picture/icon-messenger.jpg" alt="LinkedIn"></a>
+      <a href="#"><img src="/picture/icon-telegram.png" alt="YouTube"></a>
+      <a href="#"><img src="/picture/icon-tiktok.png" alt="Telegram"></a>
+      <a href="#"><img src="/picture/icon_youtube.svg" alt="Line"></a>
+      <a href="#"><img src="/picture/icon_instagram.svg" alt="WeChat"></a>
+      <a href="#"><img src="/picture/icon-linkedin.png" alt="WhatsApp"></a>
+      <a href="#"><img src="/picture/icon_line.svg" alt="TikTok"></a>
+      <a href="#"><img src="/picture/icon-wechat.jpg" alt="Discord"></a>
+      <a href="#"><img src="/picture/icon-whatsapp.jpg" alt="Messenger"></a>
+      <a href="#"><img src="/picture/icon-x.jpg" alt="Messenger"></a>
+      <a href="#"><img src="/picture/icon-viber.jpg" alt="Messenger"></a>
+    </div>
+  </footer>
+
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"
+    integrity="sha384-smHYKdLADwkXOn1EmN1qk/HfnUcbVRZyYmZ4qpPea6sjB/pTJ0euyQp0Mk8ck+5T"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+  <!-- scrollIt js -->
+  <script src="js/scrollIt.min.js"></script>
+  <script src="js/wow.min.js"></script>
+  <script>
+    wow = new WOW();
+    wow.init();
+    $(document).ready(function (e) {
+
+      $('#video-icon').on('click', function (e) {
+        e.preventDefault();
+        $('.video-popup').css('display', 'flex');
+        $('.iframe-src').slideDown();
+      });
+      $('.video-popup').on('click', function (e) {
+        var $target = e.target.nodeName;
+        var video_src = $(this).find('iframe').attr('src');
+        if ($target != 'IFRAME') {
+          $('.video-popup').fadeOut();
+          $('.iframe-src').slideUp();
+          $('.video-popup iframe').attr('src', " ");
+          $('.video-popup iframe').attr('src', video_src);
+        }
+      });
+
+      $('.slider').bxSlider({
+        pager: false
+      });
+    });
+
+    $(window).on("scroll", function () {
+
+      var bodyScroll = $(window).scrollTop(),
+        navbar = $(".navbar");
+
+      if (bodyScroll > 50) {
+        $('.navbar-logo img').attr('src', 'images/logo-black.png');
+        navbar.addClass("nav-scroll");
+
+      } else {
+        $('.navbar-logo img').attr('src', 'images/logo.png');
+        navbar.removeClass("nav-scroll");
+      }
+
+    });
+    $(window).on("load", function () {
+      var bodyScroll = $(window).scrollTop(),
+        navbar = $(".navbar");
+
+      if (bodyScroll > 50) {
+        $('.navbar-logo img').attr('src', 'images/logo-black.png');
+        navbar.addClass("nav-scroll");
+      } else {
+        $('.navbar-logo img').attr('src', 'images/logo-white.png');
+        navbar.removeClass("nav-scroll");
+      }
+
+      $.scrollIt({
+        easing: 'swing',      // the easing function for animation
+        scrollTime: 900,       // how long (in ms) the animation takes
+        activeClass: 'active', // class given to the active nav element
+        onPageChange: null,    // function(pageIndex) that is called when page is changed
+        topOffset: -63
+      });
+    });
+
+  </script>
+</body>
+
+</html>
